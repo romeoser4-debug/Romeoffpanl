@@ -29,7 +29,7 @@ public class DragService extends AccessibilityService {
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.N) {
             Path path = new Path();
             path.moveTo(500, 500); 
-            path.lineTo(500, 470); // 30px drag up
+            path.lineTo(500, 500); // 80px drag up
 
             GestureDescription.StrokeDescription stroke = new GestureDescription.StrokeDescription(path, 0, 30);
             GestureDescription gesture = new GestureDescription.Builder().addStroke(stroke).build();
